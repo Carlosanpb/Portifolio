@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfólio - Carlos Augusto</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <div class="hero-text">
+        <h1 class="nome">Carlos Augusto</h1>
+      </div>
+      <div class="hero-foto">
+        <img src="images/fotoperfil.jpeg" alt="Foto de Carlos Augusto" loading="lazy">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="sobre-mim">
+      <nav class="menu-lateral" aria-label="Seções">
+        <ul>
+          <li class="ativo" data-tab="sobre">Sobre mim</li>
+          <li data-tab="competencias">Competências</li>
+          <li data-tab="habilidades">Habilidades</li>
+          <li data-tab="experiencias">Experiências</li>
+        </ul>
+      </nav>
+
+      <div class="conteudo-sobre">
+        <!-- PANE: Sobre -->
+        <section id="pane-sobre" class="tab-panel is-active">
+          <h2>Sobre mim</h2>
+          <p>
+            Olá, meu nome é <strong>Carlos Augusto do Nascimento Paulino Benevides</strong>, tenho 20 anos e sou estudante de 
+            <strong>Análise e Desenvolvimento de Sistemas</strong> na <strong>UNIDESC</strong>.
+            Desde cedo tenho curiosidade em trabalhar com sistemas. Minha curiosidade me move a explorar novas formas de criar e aprimorar. 
+            Gosto de transformar desafios em soluções práticas e eficientes, encontrando caminhos criativos para tornar ideias complexas em resultados
+            reais e funcionais.
+          </p>
+          <p>
+            Tenho conhecimentos em <strong>Java</strong>, <strong>Python</strong> e <strong>SQL</strong>, e estou em constante evolução 
+            para aprimorar minhas habilidades técnicas e práticas no desenvolvimento de software. Valorizo o trabalho em equipe 
+            e acredito que a <strong>colaboração</strong> é o alicerce de qualquer bom projeto. 
+            Gosto de compartilhar conhecimento, aprender com os outros e contribuir na superação de desafios.
+          </p>
+        </section>
+
+        <!-- PANE: Competências -->
+        <section id="pane-competencias" class="tab-panel" hidden>
+          <h2>Competências</h2>
+          <ul>
+            <li>Resolução de problemas</li>
+            <li>Aprendizado rápido</li>
+            <li>Organização</li>
+            <li>Proatividade</li>
+          </ul>
+        </section>
+
+        <!-- PANE: Habilidades -->
+        <section id="pane-habilidades" class="tab-panel" hidden>
+          <h2>Habilidades</h2>
+          <ul>
+             <li>Lógica de Programação</li>
+            <li>Noções de Java, HTML e CSS</li>
+            <li>Comunicação e trabalho em equipe</li>
+          </ul>
+        </section>
+
+        <!-- PANE: Experiências -->
+        <section id="pane-experiencias" class="tab-panel" hidden>
+          <h2>Experiências</h2>
+          <article class="xp-item">
+            <h3>Recebimento de Notas</h3>
+            <p><strong>Período:</strong> 2025 </p>
+            <p>Administrava o recebimento de cargas e análise de estoque.</p>
+          </article>
+        </section>
+      </div>
+    </section>
+    <section class="projetos">
+  <div class="projetos-wrapper">
+    <div class="projeto-box">
+      <h3>Sistema de Gestão de Academia</h3>
+      <p>Criado em Java e Swing, com oito telas dinâmicas e navegação fluida entre as interfaces.</p>
+    </div>
+
+    <h2 class="projetos-titulo">Meus Projetos</h2>
+
+    <div class="projeto-box">
+      <h3>Brain Match</h3>
+      <p>Criado em Java utilizando a biblioteca Swing, com o objetivo de aprimorar o foco e o raciocínio do jogador.
+        Possui sistema de pontuação e interface adaptável.
+      </p>
+    </div>
+  </div>
+</section>
+<section class="contato" id="contato">
+  <h2 class="contato-titulo">Entre em<br>Contato Comigo</h2>
+
+  <form class="contato-card" id="contato-form">
+    <label for="c-email">Email:</label>
+    <input type="email" id="c-email" placeholder="seuemail@exemplo.com" required>
+
+    <label for="c-tel">Telefone:</label>
+    <input type="tel" id="c-tel" placeholder="(61) 9 9999-9999">
+
+    <label for="c-msg">Observação:</label>
+    <textarea id="c-msg" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+
+    <button type="submit" class="btn-enviar">Enviar</button>
+  </form>
+
+  <div class="contato-icons">
+    <!-- Troque os href pelos seus links -->
+    <a class="icon-btn" href="https://github.com/Carlosanpb" target="_blank" aria-label="GitHub">
+      <!-- SVG GitHub -->
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.41-4.04-1.41-.55-1.41-1.35-1.79-1.35-1.79-1.1-.75.08-.74.08-.74 1.22.09 1.86 1.26 1.86 1.26 1.08 1.86 2.83 1.33 3.52 1.02.11-.79.42-1.33.76-1.64-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.02 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5z"/>
+      </svg>
+    </a>
+
+    <a class="icon-btn" href="https://www.linkedin.com/in/carlos-augusto-abaa22346" target="_blank" aria-label="LinkedIn">
+      <!-- SVG LinkedIn -->
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5.001 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM14.5 9c-3.04 0-4.5 1.69-4.5 3.62V21h4v-6.4c0-1.02.73-1.85 2-1.85s2 .83 2 1.85V21h4v-8.38C22 10.69 20.54 9 17.5 9c-1.6 0-2.72.61-3.33 1.49h-.04V9H10v12h4v-6.33c0-1.68 1.1-2.77 2.53-2.77 1.4 0 2.47.95 2.47 2.8V21h4v-7.01C23 10.38 20.76 9 18.1 9z"/>
+      </svg>
+    </a>
+  </div>
+</section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
